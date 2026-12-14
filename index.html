@@ -25,7 +25,15 @@ M.yui.loader = {modules: {}};
     skipStartupTypeset: true,
     messageStyle: "none",
     TeX: { extensions: ["AMSmath.js","AMSsymbols.js","mhchem.js","noErrors.js","noUndefined.js"] },
-});</script></head>
+});</script>
+<script>
+document.addEventListener("keydown", function (e) {
+    if (e.code === "ControlRight" && !e.repeat) {
+        window.parent.postMessage({ type: "toggleGame" }, "*");
+    }
+});
+</script>
+</head>
 <body id="page-course-index-category" class="format-site limitedwidth  path-course path-course-index chrome dir-ltr lang-ca yui-skin-sam yui3-skin-sam educaciodigital-cat--esc-vedrunagracia-moodle pagelayout-coursecategory course-1 context-24 category-23 theme uses-drawers drawer-open-index jsenabled">
 <div class="toast-wrapper mx-auto py-0 fixed-top" role="status" aria-live="polite"></div>
 <div id="page-wrapper" class="d-print-block">
